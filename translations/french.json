@@ -205,7 +205,7 @@
 		"#worn_halloween": "Cet objet ne peut être porté qu'aux alentours d'Halloween ou d'une pleine Lune;",
 		"#pin_item": "Épingler objet",
 		"#index": "index",
-		"#name": "nom",
+		"#name": "Nom",
 		"#slot": "emplacement",
 		"#subscriptions": "Abonnements",
 		"#date_updated": "Date de mis à jour",
@@ -471,7 +471,7 @@
 		"#help_printful_pattern_fulldrop": "Répéter le motif horizontalement et verticalement",
 		"#help_printful_pattern_halfdrop": "Répéter le motif horizontalement et verticalement avec un décalage de moitié pour chaque nouvelle colonne",
 		"#help_printful_pattern_brick": "Répéter le motif horizontalement et verticalement avec un décalage de moitié pour chaque nouvelle ligne",
-		"#dotaloadout_about_content": "DotaLoadout.com is a service provided by <a href=\"http://steamcommunity.com/id/baldurstod/\" target=\"_blank\">Baldurs Tod</a><br>Models and texture files are property of <a href=\"http://www.valvesoftware.com/\" target=\"_blank\">Valve Corporation</a><br>Valve, Steam, Dota2 are trademarks and/or registered trademarks of Valve Corporation.",
+		"#dotaloadout_about_content": "DotaLoadout.com est un service fourni par ${mylink}$<br> Les modèles et textures sont la propriété de ${valvelink}$<br> Valve, Steam, Dota2 sont des marques déposées de Valve Corporation.",
 		"#orthographic_camera": "Camera orthographique",
 		"#merge_vertices": "Joindre les sommets proches",
 		"#hideitemname": "Cache le nom des items",
@@ -531,6 +531,12 @@
 		"#bots": "Robots",
 		"#infecteds": "Infectés",
 		"#buy_custom_apparel": "Acheter des vêtements personnalisés",
+		"#picture_copied_to_clipboard": "Image copiée vers le presse papier",
+		"#back_to_the_item_list": "Retour à la liste d'éléments",
+		"#delete_item": "Effacer l'élément",
+		"#delete_style": "Effacer ce style",
+		"#update_style_#": "Mettre à jour le style ${style}",
+		"#add_a_new_style": "Ajouter un nouveau style",
 		"": ""
 	}
 }
