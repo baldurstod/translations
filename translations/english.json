@@ -538,6 +538,15 @@
 		"#delete_style": "Delete style",
 		"#update_style_#": "Update style ${style}",
 		"#add_a_new_style": "Add a new style",
+		"#drop_or_select_a_file": "Drop or select a file",
+		"#preview_with_class": "Preview with: ${class}",
+		"#upload": "Upload",
+		"#upload_successful": "Upload successful",
+		"#uploading%": "Uploading${uploading}",
+		"#success": "Success",
+		"#failure": "Failure",
+		"#item_list": "Item list",
+		"#upload_your_items": "Upload your items",
 		"": ""
 	}
 }
